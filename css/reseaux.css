@@ -1,0 +1,36 @@
+header{
+    background: linear-gradient(rgb(63, 123, 187), rgb(202, 202, 122));
+    height: 300px;
+}
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 2em;
+}
+div{
+    font-size: 3.5em;
+}
+a{
+    margin-left: 40px;
+    font-size: 1.1em;
+    color: rgb(62, 14, 195);
+    text-decoration: none;
+}
+span p{
+    font-size: 1.5em;
+    font-style:oblique;
+}
+p{
+    font-size: 1.1em;
+    text-align: justify;
+}
+a:hover{
+    background-color: rgb(241, 241, 196);
+}
+ ol li{
+    color: red;
+    font-size: 1.5em;
+}
+h2{
+    font-size: 1em;
+}

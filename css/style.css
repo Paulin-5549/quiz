@@ -1,0 +1,57 @@
+header{
+    background:linear-gradient(rgb(63, 123, 187), rgb(202, 202, 122));
+    width: 1520px;
+    height: 400px;
+    text-align: center;
+}
+img{
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    margin-left: 80px;
+}
+textarea{
+    border-radius: 20px;
+}
+a{
+    margin-right: 50px;
+    color: beige;
+    font-size: 1.1em;;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+textarea{
+    margin-right: 50px;
+}
+input{
+    margin-right: 50px;
+    background-color: royalblue;
+    box-shadow: 3px 3px 3px rgb(0, 17, 255);
+    border-radius: 40%;
+    font-size: 1.1em;
+}
+a:hover{
+    background-color: blue;
+}
+div{
+    font-size: 3.5em;
+}
+p{
+    font-size: 1.1em;
+    text-align: justify;
+}
+li{
+    font-weight:bold;
+    font-size: 1.3em;
+    color: red;
+}
+footer{
+    background-color: bisque;
+    height: 300px;
+    width: 1520px;
+}
+footer img{
+    width: 30px;
+    height: 30px;
+    margin-top: 60px;
+}
